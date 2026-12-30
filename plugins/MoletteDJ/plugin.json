@@ -1,0 +1,18 @@
+{
+  "name": "Molette DJ",
+  "manufacturer": "White Ritual",
+  "version": "0.3.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "WrMD",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "DJ",
+  "file32": "VST/molette-dj-arm32.so",
+  "file64": "VST/molette-dj-arm64.so",
+  "description": "Two-deck DJ player with click wheels: sync, loops, hot cues, effects and a mixer.",
+  "author": "White Ritual",
+  "url": "https://github.com/Supraheadstudio/molette-dj",
+  "license": "MIT"
+}
