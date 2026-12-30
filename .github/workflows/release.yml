@@ -1,0 +1,20 @@
+# Builds both CPUs from this source with Open MPC's shared workflow and puts the zips in a draft release.
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "Version, e.g. 0.3.0", required: true }
+      dry_run: { type: boolean, default: false }
+jobs:
+  release:
+    uses: open-mpc/mpc-vst-plugins/.github/workflows/vst-release.yml@087e87d53cbc7e8530b515ab7685c1a52ca1ef5d
+    permissions: { contents: write }
+    with:
+      tools_ref: 087e87d53cbc7e8530b515ab7685c1a52ca1ef5d
+      tag: v${{ inputs.version }}
+      version: ${{ inputs.version }}
+      sdk_project: plugins/MoletteDJ
+      plugin_id: molette-dj
+      license: MIT
+      about: Two DJ decks with click wheels, by White Ritual
+      dry_run: ${{ inputs.dry_run }}
