@@ -27,7 +27,7 @@ On MPC OS 3.10.1 and later: unzip `Molette-DJ-<version>-mpc-sdk.zip` from the [r
 MPC OS 3.x only. Not supported: M4A/AAC, Opus, protected files.
 
 ## Good to know
-- **Status:** 0.3.0 is a beta. It passes every test in the simulator and on an emulated ARM processor, but has not been tried on a real MPC yet. Keep a copy of your project.
+- **Tested on:** MPC Live II with MPC OS 3.11. If something crackles or crashes on yours, please [open an issue](../../issues) with your model and MPC OS version.
 - **Two tracks are already on the decks** the first time you open it. Press play on A, SYNC on B, then play on B.
 - **A new track** is analysed the first time you load it. It plays while that happens.
 - **Tempo:** each track is read as one constant tempo. Live recordings that drift won't stay in sync. If the first beat is wrong, use Grid and Downbeat on the Settings page.
