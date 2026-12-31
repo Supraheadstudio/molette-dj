@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Analyse d'avance les morceaux livrés : precuire DOSSIER_DU_PLUGIN. Écrit Content/analyses/NN.mdj, que la régie sait lire.
 #include "../src/regie.hpp"
 #include <fstream>

@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Une platine : lecture d'un morceau en mémoire (16 bits, stéréo, 44,1 kHz), tempo, tonalité, boucles, repères, scratch.
 // Aucune allocation dans le fil audio. Code écrit pour Molette DJ (MIT).
 #pragma once

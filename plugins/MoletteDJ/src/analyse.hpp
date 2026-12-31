@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Analyse d'un morceau : tempo, premier temps, tonalité, volume, forme d'onde. Se fait hors du fil audio.
 #pragma once
 #include <algorithm>

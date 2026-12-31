@@ -1,3 +1,4 @@
+# Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 # Dessine l'écran de Molette DJ pour la MPC : images, TUI.json, Q-Links.json, vignettes. python3 ecran.py
 import json,math,os,re,shutil,sys
 from PIL import Image,ImageDraw,ImageFont

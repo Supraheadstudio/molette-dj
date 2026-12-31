@@ -1,5 +1,7 @@
 # Molette DJ
 
+A free DJ plugin by the darkwave band **[White Ritual](https://www.whiteritual.fr/)**.
+
 Two decks with click wheels for standalone MPCs. Load two tracks from your drive, press SYNC, mix. No phone, no computer.
 
 ![Decks](docs/decks.png)
@@ -50,9 +52,16 @@ python3 tools/build.py plugins/MoletteDJ
 For the French version, use `ecran.py fr`, copy `skins_fr` over `Plugin Skins` and write `fr` in `Content/langue.txt`.
 
 ## Who made this
-Ricardo, from the darkwave band White Ritual (Strasbourg, France). Two of our own songs, "Blue Shadow" and "In & Out", are inside so you can mix right away. You can delete them.
+**[White Ritual](https://www.whiteritual.fr/)**, a darkwave band from Strasbourg, France. Written by Ricardo Gomes (zNo), who founded the band.
 
-If you like it, [come and say hello](https://www.whiteritual.fr/links/). See also [Molette](https://github.com/Supraheadstudio/molette), our music player.
+Two of our own songs, "Blue Shadow" and "In & Out", are inside so you can mix right away. You can delete them.
+
+- Website: https://www.whiteritual.fr/
+- All our tools: https://www.whiteritual.fr/software/
+- Follow us: https://www.whiteritual.fr/links/
+- Our music player for the MPC: [Molette](https://github.com/Supraheadstudio/molette)
+
+If you reuse this code, please credit White Ritual and link to https://www.whiteritual.fr/. The MIT licence asks you to keep the copyright notice.
 
 ## Licence
 Code: MIT. The list of features was inspired by [Mixxx](https://mixxx.org); no Mixxx code is used. Third-party parts, with thanks to GreasyCratez, Emilie Gillet (Mutable Instruments), David Reid and Sean Barrett: [LICENCES-TIERS.txt](LICENCES-TIERS.txt).

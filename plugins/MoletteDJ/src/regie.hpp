@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Régie de Molette DJ pour la MPC : paramètres, gestes, pads, chargement, écran. Sans dépendance au SDK.
 //   audio()    fil audio : applique les ordres en attente, rend le son. Aucune allocation, aucun verrou.
 //   tic()      fil « régie », toutes les 10 ms : molettes tactiles, listes, textes, écran

@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Étage d'effets façon DJ, joué aux pads. Ne fait aucune allocation dans le fil audio.
 //   effets NOCT-DR (White Ritual, MIT), blocs Clouds, Rings et Warps de Mutable Instruments (Émilie Gillet, MIT),
 //   moteurs Hidden Messagez, Bitbratz et DeadStarz de GreasyCratez (MIT). Roulement, inverse, frein, rembobinage et montée : écrits ici.

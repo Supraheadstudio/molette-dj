@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Essai de la régie sans MPC : fausse carte SD, faux doigts, faux pads. Écrit des états d'écran pour vue.py.
 #include <chrono>
 #include <cstdio>

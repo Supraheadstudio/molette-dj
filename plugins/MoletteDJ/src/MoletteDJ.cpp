@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Molette DJ pour MPC : habillage de la régie avec le SDK Akai.
 #define _FILE_OFFSET_BITS 64
 #ifndef _GNU_SOURCE

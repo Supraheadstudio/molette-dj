@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Les deux morceaux livrés : chargement tout seul, bouton de la page À propos, calage.
 #include "../src/regie.hpp"
 #include <cstdarg>

@@ -1,3 +1,4 @@
+# Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 # Dessine une page de TUI.json avec un état écrit par regie.cpp. python3 essais/vue.py platines 0 sortie.png
 import json,sys,os,math
 from PIL import Image,ImageDraw,ImageFont

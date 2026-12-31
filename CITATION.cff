@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please credit White Ritual."
+title: "Molette DJ"
+version: 0.3.0
+date-released: 2026-12-31
+license: MIT
+url: "https://www.whiteritual.fr/software/"
+repository-code: "https://github.com/Supraheadstudio/molette-dj"
+authors:
+  - family-names: Gomes
+    given-names: Ricardo
+    alias: zNo
+    affiliation: "White Ritual"
+    website: "https://www.whiteritual.fr/"

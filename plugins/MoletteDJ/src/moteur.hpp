@@ -1,3 +1,4 @@
+// Molette DJ, by White Ritual (Ricardo Gomes) - https://www.whiteritual.fr/ - MIT licence
 // Deux platines, la synchro, la table de mixage, les effets de Molette, le casque et le limiteur.
 #pragma once
 #include "dj.hpp"
