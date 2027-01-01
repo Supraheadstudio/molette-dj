@@ -58,7 +58,9 @@ Two of our own songs, "Blue Shadow" and "In & Out", are inside so you can mix ri
 
 - Website: https://www.whiteritual.fr/
 - All our tools: https://www.whiteritual.fr/software/
+- Our synth for the MPC: [NOCT-SYNTH](https://github.com/Supraheadstudio/noct-synth)
 - Follow us: https://www.whiteritual.fr/links/
+- Buy us a coffee, if you like: https://buymeacoffee.com/whiteritual
 - Our music player for the MPC: [Molette](https://github.com/Supraheadstudio/molette)
 
 If you reuse this code, please credit White Ritual and link to https://www.whiteritual.fr/. The MIT licence asks you to keep the copyright notice.
